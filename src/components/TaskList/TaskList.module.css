@@ -1,0 +1,38 @@
+/* Обгортка списку */
+.userList {
+  list-style: none; /* прибираємо маркери */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* відстань між користувачами */
+}
+
+/* Кожен користувач */
+.userItem {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* При наведенні */
+.userItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Заголовок */
+.userItem h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Параграфи */
+.userItem p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
